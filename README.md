@@ -123,5 +123,5 @@ online-voting-system/
 
 ## 👨‍💻 Author
 
-- LinkedIn: [Annapaneni Bhajarangh ](https://www.linkedin.com/in/bhajarangh-annapaneni/)
-- Gmail: @bannuannapaneni3789@gmail.com
+- LinkedIn: [Keerthi Annapaneni](https://www.linkedin.com/in/keerthi-annapaneni/)
+- Gmail: @annapanenikeerthi4@gmail.com
