@@ -1,0 +1,9 @@
+com\example\voting\repository\CandidateRepository.class
+com\example\voting\service\UserService.class
+com\example\voting\OnlineVotingSystemApplication.class
+com\example\voting\model\Candidate.class
+com\example\voting\repository\UserRepository.class
+com\example\voting\controller\UserController.class
+com\example\voting\service\CandidateService.class
+com\example\voting\model\User.class
+com\example\voting\controller\VoteController.class

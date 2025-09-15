@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <title>Voting Results</title>
+  <style>
+    body {
+        background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: center;
+        padding: 50px;
+        color: #333;
+    }
+
+    h2 {
+        color: #2c3e50;
+        margin-bottom: 10px;
+    }
+
+    h3 {
+        color: #27ae60;
+        font-weight: normal;
+        margin-bottom: 40px;
+    }
+
+    .results-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .party-card {
+        background-color: #ffffff;
+        border-radius: 15px;
+        padding: 25px 30px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        min-width: 220px;
+        transition: transform 0.3s ease;
+    }
+
+    .party-card:hover {
+        transform: scale(1.05);
+    }
+
+    .party-name {
+        font-size: 22px;
+        font-weight: bold;
+        color: #e67e22;
+    }
+
+    .vote-count {
+        font-size: 20px;
+        color: #2980b9;
+        margin-top: 10px;
+    }
+
+    a {
+        display: inline-block;
+        margin-top: 40px;
+        padding: 12px 30px;
+        background-color: #2ecc71;
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 8px;
+        transition: background-color 0.3s ease;
+    }
+
+    a:hover {
+        background-color: #27ae60;
+    }
+  </style>
+</head>
+<body>
+<h3>Thank you for your valuable vote!</h3>
+
+<div class="results-container">
+  <div class="party-card" th:each="entry : ${results}">
+    <div class="party-name" th:text="${entry.key}">Party Name</div>
+    <div class="vote-count" th:text="${entry.value + ' Votes'}">0 Votes</div>
+  </div>
+</div>
+
+<a th:href="@{/}">Back to Home</a>
+
+</body>
+</html>
+
+

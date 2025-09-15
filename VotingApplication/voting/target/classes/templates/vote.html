@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Vote - Voting System</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            padding: 40px;
+            color: #333;
+        }
+
+        h2 {
+            color: #2C3E50;
+            margin-bottom: 30px;
+        }
+
+        form {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            display: inline-block;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        label {
+            font-size: 18px;
+            display: block;
+            margin: 10px 0;
+        }
+
+        input[type="radio"] {
+            margin-right: 10px;
+        }
+
+        button {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 8px;
+            margin-top: 20px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #1e8449;
+        }
+    </style>
+</head>
+<body>
+<h2>Vote for Your Favorite Candidate</h2>
+
+<form th:action="@{/vote}" method="post">
+    <label><input type="radio" name="candidateId" value="1" required/> Party A</label>
+    <label><input type="radio" name="candidateId" value="2"/> Party B</label>
+    <label><input type="radio" name="candidateId" value="3"/> Party C</label>
+    <label><input type="radio" name="candidateId" value="4"/> Party D</label>
+
+    <br/>
+    <button type="submit">Submit Vote</button>
+</form>
+</body>
+</html>
+
+
